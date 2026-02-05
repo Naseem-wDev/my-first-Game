@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #222831;
+  color: #fff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+#game-container {
+  width: 480px;
+  height: 720px;
+  background: #393e46;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+canvas {
+  display: block;
+  margin: 0 auto;
+  background: #aad8d3;
+  border-radius: 12px;
+}
